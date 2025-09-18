@@ -1,0 +1,402 @@
+
+        <!DOCTYPE html>
+        <html lang="zh-CN">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Q2SQL RAG评估报告</title>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 20px; }
+                .header { background-color: #f0f0f0; padding: 20px; border-radius: 5px; }
+                .summary { background-color: #e8f5e8; padding: 15px; margin: 20px 0; border-radius: 5px; }
+                .metrics { display: flex; flex-wrap: wrap; gap: 20px; margin: 20px 0; }
+                .metric-card { background-color: #f9f9f9; padding: 15px; border-radius: 5px; flex: 1; min-width: 200px; }
+                table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+                th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                th { background-color: #f2f2f2; }
+                .score-high { color: #28a745; font-weight: bold; }
+                .score-medium { color: #ffc107; font-weight: bold; }
+                .score-low { color: #dc3545; font-weight: bold; }
+            </style>
+        </head>
+        <body>
+            <div class="header">
+                <h1>Q2SQL RAG评估报告</h1>
+                <p>导出时间: 2025-09-18 13:51:04</p>
+                <p>样本总数: 36</p>
+            </div>
+            
+            <div class="summary">
+                <h2>评估摘要</h2>
+                <ul>
+                    <li>平均综合得分: <strong>0.774</strong></li>
+                    <li>最高分: 0.888</li>
+                    <li>最低分: 0.487</li>
+                    <li>高分样本(≥0.8): 21个</li>
+                    <li>中等分数样本(0.6-0.8): 10个</li>
+                    <li>低分样本(<0.6): 5个</li>
+                </ul>
+            </div>
+            
+            <div class="metrics">
+                <div class="metric-card">
+                    <h3>检索性能</h3>
+                    <p>平均相关性: 0.595</p>
+                    <p>平均覆盖度: 0.789</p>
+                </div>
+                <div class="metric-card">
+                    <h3>生成质量</h3>
+                    <p>平均正确率: 1.000</p>
+                    <p>平均完整性: 0.000</p>
+                </div>
+            </div>
+            
+            <h2>详细结果</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>样本ID</th>
+                        <th>问题</th>
+                        <th>综合得分</th>
+                        <th>检索相关性</th>
+                        <th>SQL正确率</th>
+                        <th>语法正确</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                    <tr>
+                        <td>0</td>
+                        <td>List all actors with their IDs and names.</td>
+                        <td class="score-low">0.487</td>
+                        <td>0.000</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>1</td>
+                        <td>Add a new actor named 'John Doe'.</td>
+                        <td class="score-high">0.855</td>
+                        <td>0.773</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>2</td>
+                        <td>Update the last name of actor with ID 1 to 'Smith'.</td>
+                        <td class="score-medium">0.689</td>
+                        <td>0.443</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>3</td>
+                        <td>Delete the actor with ID 2.</td>
+                        <td class="score-high">0.865</td>
+                        <td>0.824</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>4</td>
+                        <td>Show all films and their descriptions.</td>
+                        <td class="score-low">0.500</td>
+                        <td>0.000</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>5</td>
+                        <td>Insert a new film titled 'New Movie' in language 1.</td>
+                        <td class="score-high">0.859</td>
+                        <td>0.793</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>6</td>
+                        <td>Change the rating of film ID 3 to 'PG-13'.</td>
+                        <td class="score-high">0.855</td>
+                        <td>0.776</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>7</td>
+                        <td>Remove the film with ID 4.</td>
+                        <td class="score-high">0.858</td>
+                        <td>0.788</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>8</td>
+                        <td>Retrieve all categories.</td>
+                        <td class="score-low">0.500</td>
+                        <td>0.000</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>9</td>
+                        <td>Add a new category 'Horror'.</td>
+                        <td class="score-high">0.865</td>
+                        <td>0.827</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>10</td>
+                        <td>Rename category ID 5 to 'Thriller'.</td>
+                        <td class="score-high">0.860</td>
+                        <td>0.799</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>11</td>
+                        <td>Delete category with ID 6.</td>
+                        <td class="score-high">0.888</td>
+                        <td>0.855</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>12</td>
+                        <td>List all customers with their store and email.</td>
+                        <td class="score-medium">0.681</td>
+                        <td>0.473</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>13</td>
+                        <td>Create a new customer for store 1 named 'Alice Brown'.</td>
+                        <td class="score-medium">0.729</td>
+                        <td>0.447</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>14</td>
+                        <td>Update email of customer ID 10 to 'newemail@example.com'.</td>
+                        <td class="score-high">0.864</td>
+                        <td>0.818</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>15</td>
+                        <td>Remove customer with ID 11.</td>
+                        <td class="score-high">0.860</td>
+                        <td>0.800</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>16</td>
+                        <td>Show inventory items for film ID 5.</td>
+                        <td class="score-low">0.596</td>
+                        <td>0.080</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>17</td>
+                        <td>Add a new inventory item for film 5 in store 2.</td>
+                        <td class="score-medium">0.775</td>
+                        <td>0.575</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>18</td>
+                        <td>Update the store of inventory ID 20 to store 3.</td>
+                        <td class="score-medium">0.730</td>
+                        <td>0.449</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>19</td>
+                        <td>Delete inventory record with ID 21.</td>
+                        <td class="score-high">0.857</td>
+                        <td>0.783</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>20</td>
+                        <td>List recent rentals with rental date and customer.</td>
+                        <td class="score-medium">0.604</td>
+                        <td>0.118</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>21</td>
+                        <td>Record a new rental for inventory 15 by customer 5.</td>
+                        <td class="score-medium">0.776</td>
+                        <td>0.580</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>22</td>
+                        <td>Update return date for rental ID 3 to current time.</td>
+                        <td class="score-high">0.857</td>
+                        <td>0.800</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>23</td>
+                        <td>Remove the rental record with ID 4.</td>
+                        <td class="score-high">0.877</td>
+                        <td>0.804</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>24</td>
+                        <td>Show all payments with amount and date.</td>
+                        <td class="score-high">0.865</td>
+                        <td>0.826</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>25</td>
+                        <td>Add a payment of 9.99 for rental 3 by customer 5.</td>
+                        <td class="score-medium">0.767</td>
+                        <td>0.535</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>26</td>
+                        <td>Change payment amount of payment ID 6 to 12.50.</td>
+                        <td class="score-high">0.858</td>
+                        <td>0.792</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>27</td>
+                        <td>Delete payment record with ID 7.</td>
+                        <td class="score-high">0.859</td>
+                        <td>0.793</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>28</td>
+                        <td>List all staff with names and email.</td>
+                        <td class="score-medium">0.690</td>
+                        <td>0.451</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>29</td>
+                        <td>Hire a new staff member 'Bob Lee' at store 1.</td>
+                        <td class="score-medium">0.728</td>
+                        <td>0.438</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>30</td>
+                        <td>Deactivate staff with ID 2.</td>
+                        <td class="score-high">0.858</td>
+                        <td>0.790</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>31</td>
+                        <td>Remove staff member with ID 3.</td>
+                        <td class="score-high">0.854</td>
+                        <td>0.772</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>32</td>
+                        <td>Show all stores with manager and address.</td>
+                        <td class="score-low">0.500</td>
+                        <td>0.000</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>33</td>
+                        <td>Open a new store with manager 2 at address 3.</td>
+                        <td class="score-high">0.859</td>
+                        <td>0.797</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>34</td>
+                        <td>Change manager of store ID 2 to staff ID 4.</td>
+                        <td class="score-high">0.858</td>
+                        <td>0.788</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                    <tr>
+                        <td>35</td>
+                        <td>Close (delete) store with ID 3.</td>
+                        <td class="score-high">0.882</td>
+                        <td>0.829</td>
+                        <td>1.000</td>
+                        <td>✓</td>
+                    </tr>
+            
+                </tbody>
+            </table>
+            
+            <div class="summary">
+                <h2>改进建议</h2>
+                <ul><li>优化检索算法：使用向量数据库或语义搜索提升相关性</li><li>改进文档索引策略：建立更好的Schema-问题映射关系</li><li>增加相关性评分机制：引入多维度评分（语义相似度、实体匹配度）</li>
+                </ul>
+            </div>
+        </body>
+        </html>
+        

@@ -1,0 +1,26 @@
+[
+  {
+    "question": "Add a new inventory item for film 5 in store 2.",
+    "sql": "INSERT INTO inventory (film_id, store_id) VALUES (5, 2);"
+  },
+  {
+    "question": "Change manager of store ID 2 to staff ID 4.",
+    "sql": "UPDATE store SET manager_staff_id = 4 WHERE store_id = 2;"
+  },
+  {
+    "question": "Show all films and their descriptions.",
+    "sql": "SELECT film_id, title, description FROM film;"
+  },
+  {
+    "question": "List all staff with names and email.",
+    "sql": "SELECT staff_id, first_name, last_name, email FROM staff;"
+  },
+  {
+    "question": "Hire a new staff member 'Bob Lee' at store 1.",
+    "sql": "INSERT INTO staff (first_name, last_name, address_id, store_id, active, username) VALUES ('Bob', 'Lee', 1, 1, 1, 'boblee');"
+  },
+  {
+    "question": "Rename category ID 5 to 'Thriller'.",
+    "sql": "UPDATE category SET name = 'Thriller' WHERE category_id = 5;"
+  }
+]

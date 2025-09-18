@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Remove staff member with ID 3.",
+    "sql": "DELETE FROM staff WHERE staff_id = 3;"
+  },
+  {
+    "question": "Delete inventory record with ID 21.",
+    "sql": "DELETE FROM inventory WHERE inventory_id = 21;"
+  },
+  {
+    "question": "List all customers with their store and email.",
+    "sql": "SELECT customer_id, store_id, email FROM customer;"
+  },
+  {
+    "question": "Update the last name of actor with ID 1 to 'Smith'.",
+    "sql": "UPDATE actor SET last_name = 'Smith' WHERE actor_id = 1;"
+  },
+  {
+    "question": "Close (delete) store with ID 3.",
+    "sql": "DELETE FROM store WHERE store_id = 3;"
+  }
+]

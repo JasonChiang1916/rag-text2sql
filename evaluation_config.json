@@ -1,0 +1,36 @@
+{
+  "retrieval_weights": {
+    "context_relevance": 0.3,
+    "schema_coverage": 0.4,
+    "redundancy": 0.3
+  },
+  "generation_weights": {
+    "sql_correctness": 0.5,
+    "syntax_valid": 0.2,
+    "field_completeness": 0.3
+  },
+  "overall_weights": {
+    "retrieval_score": 0.4,
+    "generation_score": 0.6
+  },
+  "thresholds": {
+    "low_score": 0.6,
+    "medium_score": 0.8,
+    "high_score": 0.9
+  },
+  "db_config": {
+    "host": "localhost",
+    "port": "3306",
+    "database": "sakila",
+    "user": "root",
+    "password": "1qaz2wsx!"
+  },
+  "enable_sql_execution": true,
+  "enable_performance_analysis": true,
+  "enable_error_analysis": true,
+  "save_detailed_results": true,
+  "output_formats": [
+    "html"
+  ],
+  "report_path": "evaluation_report"
+}

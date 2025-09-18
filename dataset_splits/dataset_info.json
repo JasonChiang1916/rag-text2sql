@@ -1,0 +1,42 @@
+{
+  "dataset_name": "q2sql_pairs.json",
+  "total_samples": 36,
+  "splits": {
+    "train": 25,
+    "validation": 5,
+    "test": 6
+  },
+  "split_ratios": {
+    "train": 0.6944444444444444,
+    "validation": 0.1388888888888889,
+    "test": 0.16666666666666666
+  },
+  "basic_stats": {
+    "total_samples": 36,
+    "sql_types": {
+      "SELECT": 9,
+      "INSERT": 9,
+      "UPDATE": 9,
+      "DELETE": 9
+    },
+    "table_usage": {
+      "actor": 3,
+      "into": 9,
+      "from": 9,
+      "film": 3,
+      "category": 3,
+      "customer": 3,
+      "inventory": 3,
+      "rental": 3,
+      "payment": 3,
+      "staff": 3,
+      "store": 3
+    },
+    "avg_complexity": -0.013101851851851847,
+    "complexity_distribution": {
+      "simple": 36,
+      "medium": 0,
+      "complex": 0
+    }
+  }
+}
